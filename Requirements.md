@@ -1,4 +1,17 @@
-Paul Buonopane CS225
+Functionality
+=============
+
+Usability
+=========
+
+Reliability
+===========
+
+Performance
+===========
+
+Supportability
+==============
 
 ```
 Improve tab focus order
