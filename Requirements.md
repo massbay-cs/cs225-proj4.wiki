@@ -1,5 +1,6 @@
 Paul Buonopane CS225
 
+```
 Improve tab focus order
 Ensure textbox placeholder text is erased when typing for ZIP code field
 Support foreign phone numbers, extension, etc.
@@ -18,3 +19,4 @@ Fix confusing sub-event system; event and sub-event terminology is inconsistent
 Revise manual
 Fix layout of dialogs
 Home should bring user to Calendar page, not Event Details or Register for Event
+```
