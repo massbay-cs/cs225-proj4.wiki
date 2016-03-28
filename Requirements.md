@@ -28,6 +28,11 @@ Functionality
 	* Budget
 	* Calendar of events/tasks
 	* Event details
+		* Name
+		* Location
+		* Duration
+		* Required tools/equipment
+		* Handler/manager/chair
 	* Task progress
 * Forms
 	* Registration
@@ -41,7 +46,30 @@ Functionality
 			* Charges
 	* Budget
 		* Expense
-
+			* Location
+			* Usage:
+				* Hourly
+				* Daily
+				* All event
+			* Food
+			* Audio/video
+		* Income
+			* Registration fees
+			* Fundraising
+	* Sub-events
+		* During actual event
+		* Pre-events
+		* Post-events
+		* Fields:
+			* Name
+			* Type (pre, post, during)
+			* Duration
+			* Date/time
+			* Location
+	* Buttons on each form
+		* Save
+		* Cancel/Revert
+		
 Usability
 =========
 
@@ -53,6 +81,7 @@ Performance
 
 Supportability
 ==============
+
 
 ```
 Improve tab focus order
