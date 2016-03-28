@@ -1,6 +1,47 @@
 Functionality
 =============
 
+* Calendar
+* Users
+	* Organizers
+		* Privileged
+			* Add events to calendar
+			* Add tasks to events
+			* Add other organizers
+		* Non-privileged
+	* Participants
+		* Added by organizers along with contact info
+		* Can customize own contact info (?)
+* Events
+	* Each event has associated tasks
+* Track completion of tasks
+* Track completion of events based on completion of its tasks
+* Committees
+	* Managed by organizers
+* Email
+	* Can be sent from and received by users/groups
+		* *What's a group?*
+	* Automatic email reminders for important dates/events
+* Budget
+	* Managed by organizer
+* Reports
+	* Budget
+	* Calendar of events/tasks
+	* Event details
+	* Task progress
+* Forms
+	* Registration
+		* Name
+		* Address
+		* Phone number
+		* Email address
+		* Affiliation
+		* No longer include:
+			* CC
+			* Charges
+	* Budget
+		* Expense
+
 Usability
 =========
 
