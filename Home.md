@@ -3,14 +3,14 @@
 
 # GitHub usernames #
 
-* Paul Buonopane:   Zenexer
-* Thomas Buckley:   F-Torakuma
-* David Dew:        dewskii
-* Connor Wong:      chocolatedounut
-* Andrew Welch:     Andrewwelch33
-* Justin Shen:      jshen94
-* michael demilia:  m_demilia1
-* Evan Vasilauskas: vaskill
-* Bill Conner:      wconner
-* Corey Skinner:    CoreySkinner
-* Fred Dolan:       fredepd
+* Paul Buonopane:      Zenexer
+* Thomas Buckley:      F-Torakuma
+* David Dew:           dewskii
+* Connor Wong:         chocolatedounut
+* Andrew Welch:        Andrewwelch33
+* Justin Shen:         jshen94
+* michael demilia:     m_demilia1 (not yet a member)
+* Evan Vasilauskas:    vaskill
+* Bill Conner:         wconner
+* Corey Skinner:       CoreySkinner
+* Fred Dolan:          fredepd
