@@ -1,7 +1,7 @@
 * Original project: https://github.com/MassBayCS225/EMS/
 * [**Requirements**](Requirements)
 
-# Enter your name and GitHub username below #
+# GitHub usernames #
 
 * Paul Buonopane:   Zenexer
 * Thomas Buckley:   F-Torakuma
