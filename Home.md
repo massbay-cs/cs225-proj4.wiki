@@ -1,1 +1,1 @@
-Welcome to the cs225-proj4 wiki!
+Original project: https://github.com/MassBayCS225/EMS/
