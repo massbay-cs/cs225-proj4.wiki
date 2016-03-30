@@ -112,8 +112,8 @@ Usability
 * Enter should submit dialog forms
 * Only one layer of tabs
 * Calendar
-	* Jump to "Today"
-	* Jump to arbitrary date
+	* Jump to "Today" #20
+	* Jump to arbitrary date #21
 * Descriptive section labeling
 * Controls should be sized to dialogs
 * Calculated totals should be displayed on forms that take numerical input
