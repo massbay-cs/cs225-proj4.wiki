@@ -70,7 +70,6 @@ Functionality
 Data
 ====
 
-* Validation of data
 * Participants
 	* Name
 	* Address
@@ -107,25 +106,27 @@ Data
 Usability
 =========
 
-* Tab focus order should be taken into accounts
+* Tab focus order should be taken into accounts [#1](https://github.com/massbay-cs/cs225-proj4/issues/1)
 * Unified button labeling (Save, Cancel)
-* Enter should submit dialog forms
-* Only one layer of tabs
+* Enter should submit dialog forms [#10](https://github.com/massbay-cs/cs225-proj4/issues/10)
+* Only one layer of tabs [#18](https://github.com/massbay-cs/cs225-proj4/issues/18)
 * Calendar
-	* Jump to "Today" #20
-	* Jump to arbitrary date #21
+	* Jump to "Today" [#20](https://github.com/massbay-cs/cs225-proj4/issues/20)
+	* Jump to arbitrary date [#21](https://github.com/massbay-cs/cs225-proj4/issues/21)
 * Descriptive section labeling
 * Controls should be sized to dialogs
 * Calculated totals should be displayed on forms that take numerical input
-* Validation of fields
+* Validation of fields [#3](https://github.com/massbay-cs/cs225-proj4/issues/3)
 * Everything should be cancelable
 * Confirmation dialogs for destructive events
 * Simplified UI
 * In-program manual
+* Placeholders for form fields where lacking labels [#2](https://github.com/massbay-cs/cs225-proj4/issues/2)
 
 Reliability
 ===========
 
+* Security [#19](https://github.com/massbay-cs/cs225-proj4/issues/19)
 * Shouldn't crash
 * Preservation of data; avoid data loss
 * Reliable database implementation (e.g. SQLite)
