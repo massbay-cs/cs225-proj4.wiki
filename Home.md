@@ -3,18 +3,28 @@
 
 # GitHub usernames #
 
-* Paul Buonopane:      Zenexer
-* Thomas Buckley:      F-Torakuma
-* David Dew:           dewskii
-* Connor Wong:         chocolatedounut
+## Frontend ##
+
 * Andrew Welch:        Andrewwelch33
-* Justin Shen:         jshen94
-* michael demilia:     m_demilia1 (not yet a member)
-* Evan Vasilauskas:    vaskill
-* Bill Conner:         wconner
-* Corey Skinner:       CoreySkinner
-* Fred Dolan:          fredepd
+* Michael Demilia:     mdemilia1
 * Syed Gilani:         ITheGuy
 * Catherine Denis:     Heratcoz
+* Corey Skinner:       CoreySkinner
+* Justin Shen:         jshen94
+* Fred Dolan:          fredepd
+
+## Backend ##
+
+* Paul Buonopane:      Zenexer
 * Alexander Popov:     Pchel666
-* Benjamin Boudreau:    Bentheechidna
+* David Dew:           dewskii
+* Thomas Buckley:      F-Torakuma
+* Benjamin Boudreau:   Bentheechidna
+* Bill Conner:         wconner
+* Connor Wong:         chocolatedounut
+
+## Unassigned ##
+
+* Evan Vasilauskas:    vaskill
+* Alec
+* Kevin
