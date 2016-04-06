@@ -8,7 +8,7 @@
 * Andrew Welch:        Andrewwelch33 andrewwelch33@gmail.com 978 790 1909
 * Michael Demilia:     mdemilia1
 * Syed Gilani:         ITheGuy s_gilani@post.gmail.com 508 535 5065
-* Catherine Denis:     Heratcoz
+* Catherine Denis:     Heratcoz c_denis@post.massbay.edu 617 905 9022
 * Corey Skinner:       CoreySkinner
 * Justin Shen:         jshen94    jshen94@gmail.com - 508 446 4049
 * Fred Dolan:          fredepd    fredepdolan@gmail.com - 617-610-0234
