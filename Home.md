@@ -7,7 +7,7 @@
 
 * Andrew Welch:        Andrewwelch33 andrewwelch33@gmail.com 978 790 1909
 * Michael Demilia:     mdemilia1
-* Syed Gilani:         ITheGuy
+* Syed Gilani:         ITheGuy s_gilani@post.gmail.com 508 535 5065
 * Catherine Denis:     Heratcoz
 * Corey Skinner:       CoreySkinner
 * Justin Shen:         jshen94    jshen94@gmail.com - 508 446 4049
