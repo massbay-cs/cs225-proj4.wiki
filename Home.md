@@ -11,7 +11,7 @@
 * Catherine Denis:     Heratcoz
 * Corey Skinner:       CoreySkinner
 * Justin Shen:         jshen94
-* Fred Dolan:          fredepd
+* Fred Dolan:          fredepd    fredepdolan@gmail.com - 617-610-0234
 * Evan Vasilauskas:    vaskill
 
 ## Backend ##
