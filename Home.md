@@ -12,6 +12,7 @@
 * Corey Skinner:       CoreySkinner
 * Justin Shen:         jshen94
 * Fred Dolan:          fredepd
+* Evan Vasilauskas:    vaskill
 
 ## Backend ##
 
@@ -25,6 +26,5 @@
 
 ## Unassigned ##
 
-* Evan Vasilauskas:    vaskill
 * Alec
 * Kevin
