@@ -10,7 +10,7 @@
 * Syed Gilani:         ITheGuy
 * Catherine Denis:     Heratcoz
 * Corey Skinner:       CoreySkinner
-* Justin Shen:         jshen94
+* Justin Shen:         jshen94    jshen94@gmail.com - 508 446 4049
 * Fred Dolan:          fredepd    fredepdolan@gmail.com - 617-610-0234
 * Evan Vasilauskas:    vaskill     Vasilauskase@gmail.com - 774-217-9733
 
