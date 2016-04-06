@@ -5,7 +5,7 @@
 
 ## Frontend ##
 
-* Andrew Welch:        Andrewwelch33
+* Andrew Welch:        Andrewwelch33 andrewwelch33@gmail.com 978 790 1909
 * Michael Demilia:     mdemilia1
 * Syed Gilani:         ITheGuy
 * Catherine Denis:     Heratcoz
