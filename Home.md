@@ -18,7 +18,7 @@
 
 * Paul Buonopane:      Zenexer
 * Alexander Popov:     Pchel666
-* David Dew:           dewskii
+* David Dew:           dewskii d_dew@post.massbay.edu - 781-635-7906
 * Thomas Buckley:      F-Torakuma
 * Benjamin Boudreau:   Bentheechidna
 * Bill Conner:         wconner
