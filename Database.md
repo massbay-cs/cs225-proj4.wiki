@@ -14,4 +14,3 @@
 * Merge income and expense tables
 * Remove rootkey table
 
-@Zenexer Hey Paul, David, was sick yesterday what should I be working on?
