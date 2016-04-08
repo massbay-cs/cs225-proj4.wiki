@@ -16,9 +16,9 @@
 		- Should be able to send email to anyone/everyone
 		- Should be able to view information of participants who opt out of contact info sharing
 - **Participants**
-	- Should be able to view calendar
 	- Shouldn't be able to send email to other participants
-	- Should be able to send email to the organizers of any given committee
 	- Shouldn't be able to view information of participants who opt out of contact info sharing
+	- Should be able to view calendar
+	- Should be able to send email to the organizers of any given committee
 	- Should be able to set own contact information
 	- Should be able to choose whether own contact information is public
