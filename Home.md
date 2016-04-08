@@ -23,8 +23,4 @@
 * Benjamin Boudreau:   Bentheechidna
 * Bill Conner:         wconner
 * Connor Wong:         chocolatedounut
-
-## Unassigned ##
-
-* Alec
-* Kevin
+* Alec:                ?
