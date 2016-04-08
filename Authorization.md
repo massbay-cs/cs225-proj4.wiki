@@ -1,0 +1,24 @@
+- **Organizers**
+	- **Admins**
+		- Shouldn't be able to modify participants' information
+		- Should be able to edit budget
+	- **Committee Leaders**
+		- Shouldn't be able to modify participants' information
+		- Should be able to view budget
+	- **Committee Members**
+		- Shouldn't be able to modify participants' information
+		- Shouldn't be able to change events
+		- Shouldn't be able to change budget
+		- Shouldn't be able to view budget
+		- Should be able to view calendar
+		- Should be able to view organizers
+		- Should be able to choose which committees they're interested in
+		- Should be able to send email to anyone/everyone
+		- Should be able to view information of participants who opt out of contact info sharing
+- **Participants**
+	- Should be able to view calendar
+	- Shouldn't be able to send email to other participants
+	- Should be able to send email to the organizers of any given committee
+	- Shouldn't be able to view information of participants who opt out of contact info sharing
+	- Should be able to set own contact information
+	- Should be able to choose whether own contact information is public
