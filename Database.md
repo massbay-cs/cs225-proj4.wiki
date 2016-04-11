@@ -7,7 +7,7 @@
 * tasks:       Dave
 * income:      Thomas
 * expense:     Thomas
-* rootkey:     Paul
+* <s>rootkey:     Paul</s>
 
 # Changes #
 
