@@ -1,13 +1,13 @@
 # Tables #
 
-* users:       Bill
-* events:      Ben
-* subevents:   Connor
-* committee:   Alexander
-* tasks:       Dave
-* income:      Thomas
-* expense:     Thomas
-* <s>rootkey:     Paul</s>
+* users:       Bill (wconner)
+* events:      Ben (Bentheechidna)
+* subevents:   Connor (chocolatedounut)
+* committee:   Alexander (Pchel666)
+* tasks:       Dave (dewskii)
+* income:      Thomas (F-Torakuma) / Paul (Zenexer)
+* expense:     Thomas (F-Torakuma) / Paul (Zenexer)
+* <s>rootkey:  Paul (Zenexer)</s>
 
 # Changes #
 
