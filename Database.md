@@ -4,10 +4,10 @@
 * events:      Ben
 * subevents:   Connor
 * committee:   Alexander
-* tasks:       Alec
+* tasks:       Dave
 * income:      Thomas
 * expense:     Thomas
-* rootkey:     rootkey
+* rootkey:     Paul
 
 # Changes #
 
