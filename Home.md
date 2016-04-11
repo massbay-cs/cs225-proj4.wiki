@@ -4,4 +4,4 @@
 
 ## Frontend ##
 
-* 4/11: Please write your progress [[2016-04-11|here]].
+* 4/11: Please write your progress [[here|Front End Progress]].
