@@ -11,3 +11,6 @@ Catherine:
 * "Close" has been changed to "Cancel" for many buttons
 -- If I see any strays, I'll be sure to find them.
 * Reports made uneditable and wrapped lines
+
+Justin:
+* Month - Day validation has been fixed by the new source code
