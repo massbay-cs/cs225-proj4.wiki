@@ -2,6 +2,8 @@
 * [[Contributors]]
 * [Original project](https://github.com/MassBayCS225/EMS/)
 * [[Requirements]]
+* Development
+	* [[IntelliJ]]
 * Components
 	* [[Authorization]]
 	* [[Database]]
