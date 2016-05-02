@@ -15,7 +15,7 @@
 	* [Build status][travis]
 	* [Downloads][bintray]
 
-[![Build status: master][travis-status-master]][travis] 
+[![Build status: master][travis-status-master]][travis]  
 [![Latest stable version][bintray-stable-version]][bintray-stable]  
 [![Latest dev version][bintray-dev-version]][bintray-dev]  
 [![To-do count][codeclimate-issues-status]][codeclimate-issues]
