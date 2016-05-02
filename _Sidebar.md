@@ -6,9 +6,6 @@
 	* [[Requirements]]
 	* [[Authorization]]
 	* [[Database]]
-* Status reports
-	* [[Backend|Backend progress]]
-	* [[Frontend|Front End Progress]]
 * Tools
 	* [Original repo][github-orig]
 	* [Team chat][gitter]
