@@ -1,4 +1,4 @@
-* Original project: https://github.com/MassBayCS225/EMS/
+Original project: https://github.com/MassBayCS225/EMS/
 
 # GitHub usernames #
 
