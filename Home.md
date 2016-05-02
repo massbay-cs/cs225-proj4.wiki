@@ -3,6 +3,10 @@
 	* [Releases](https://github.com/massbay-cs/cs225-proj4/releases), including JAR and code ZIP downloads
 	* [Remaining issues](https://github.com/massbay-cs/cs225-proj4/issues)
 	* [Completed issues](https://github.com/massbay-cs/cs225-proj4/issues?q=is%3Aissue+is%3Aclosed)
+		* [Participant privilege docs](https://github.com/massbay-cs/cs225-proj4/issues/75)
+		* [Committee Member privilege docs](https://github.com/massbay-cs/cs225-proj4/issues/74)
+		* [Committee Leader privilege docs](https://github.com/massbay-cs/cs225-proj4/issues/73)
+		* [Administrator privilege docs](https://github.com/massbay-cs/cs225-proj4/issues/72)
 	* [Code review](https://github.com/massbay-cs/cs225-proj4/pulls?q=is%3Apr+is%3Aclosed) (only used toward the end of the project)
 	* Wiki
 		* [Coding/IDE guide](https://github.com/massbay-cs/cs225-proj4/wiki/IntelliJ)
