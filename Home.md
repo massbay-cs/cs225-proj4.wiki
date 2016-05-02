@@ -17,7 +17,7 @@
 	* [Build history](https://travis-ci.org/massbay-cs/cs225-proj4/builds)
 * Artifact management
 	* [Latest development version](https://bintray.com/massbay-cs/cs225-proj4/cs225-proj4-dev/view)
-	* [Latest "release" version](https://bintray.com/massbay-cs/cs225-proj4/cs225-proj4-stable/view)--note that this is lacking artifacts pending the fix of [a Travis CI bug](https://github.com/travis-ci/travis-ci/issues/5981)
+	* [Latest "release" version](https://bintray.com/massbay-cs/cs225-proj4/cs225-proj4-stable/view) (lacking artifacts pending the fix of [a Travis CI bug](https://github.com/travis-ci/travis-ci/issues/5981))
 * Within repository
 	* [README](https://github.com/massbay-cs/cs225-proj4/blob/v0.2.0/README.md), including system requirements
 	* [Release notes](https://github.com/massbay-cs/cs225-proj4/blob/v0.2.0/RELEASE.txt)
