@@ -8,7 +8,7 @@ Original project: https://github.com/MassBayCS225/EMS/
 * Andrew Welch:        Andrewwelch33     andrewwelch33 gmail com
 * Michael Demilia:     mdemilia1         mikedemilia93 gmail com
 * Syed Gilani:         ITheGuy           s_gilani      post gmail com
-* Catherine Denis:     Heratcoz          c_denis       post massbay edu
+* Catherine Denis:     Reztocha          c_denis       post massbay edu
 * Corey Skinner:       CoreySkinner
 * Justin Shen:         jshen94           jshen94       gmail com
 * Fred Dolan:          fredepd           fredepdolan   gmail com
